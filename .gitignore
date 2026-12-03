@@ -1,0 +1,13 @@
+# Local secrets / per-deployment settings
+.env
+
+# Backups made by the backup instructions in the README
+backups/
+*.tar.gz
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
