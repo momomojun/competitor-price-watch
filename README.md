@@ -105,7 +105,7 @@ ssh pextra
 ### 1. Prepare the VM (once)
 
 ```bash
-git clone https://github.com/<your-account>/competitor-price-watch.git
+git clone https://github.com/momomojun/competitor-price-watch.git
 cd competitor-price-watch
 ./scripts/setup-vm.sh        # fixes missing DNS if needed, installs Docker + Compose
 exit                         # log back in so the docker group applies
